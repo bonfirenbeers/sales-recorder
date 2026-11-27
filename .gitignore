@@ -1,0 +1,4 @@
+sales.csv
+sales.csv.tmp
+*.csv
+.DS_Store
